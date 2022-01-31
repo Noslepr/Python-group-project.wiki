@@ -6,12 +6,23 @@
 * Update
 * Delete
 
-* Commenting on projects
+## Commenting on projects
+* Create
+* Read
+* Update
+* Delete
 
-* Adding photos and videos to projects
+## Adding photos and videos to projects
+* Create
+* Read
+* Bonus: Update
+* Bonus: Delete
 
-* Searching projects by keyword
+## Searching projects by keyword
+* Read
 
-* Bonus: Featured project channels
+## Bonus: Featured project channels
 
-* Bonus: Categories
+## Bonus: Categories
+* Create
+* Read
