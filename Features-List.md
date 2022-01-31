@@ -1,6 +1,8 @@
+# Feature List
+
 ## Projects
 
-## commenting on projects
+## Commenting on projects
 
 ## Adding photos and videos to projects
 
