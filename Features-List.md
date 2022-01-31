@@ -1,6 +1,10 @@
 # Feature List
 
-* Projects
+## Projects
+* Create
+* Read
+* Update
+* Delete
 
 * Commenting on projects
 
