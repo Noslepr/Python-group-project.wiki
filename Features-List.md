@@ -1,13 +1,13 @@
 # Feature List
 
-## Projects
+* Projects
 
-## Commenting on projects
+* Commenting on projects
 
-## Adding photos and videos to projects
+* Adding photos and videos to projects
 
-## Searching projects by keyword
+* Searching projects by keyword
 
-## Bonus: Featured project channels
+* Bonus: Featured project channels
 
-## Bonus: Categories
+* Bonus: Categories
