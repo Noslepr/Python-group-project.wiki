@@ -1,1 +1,1 @@
-![](https://files.slack.com/files-pri/T03GU501J-F030Y5DUADT/image.png)
+![](https://github.com/Noslepr/Python-group-project/blob/main/database-schema.png)
