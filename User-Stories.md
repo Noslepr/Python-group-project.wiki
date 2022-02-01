@@ -31,7 +31,7 @@
 ## Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to the splash-page/homepage with recent questions.
+    * I can log out of my account and be redirected to the splash-page/homepage.
     * So that I can easily log out to keep my information secure.
 
 ## Searching Projects
@@ -65,7 +65,7 @@
   project anywhere that project appears.
   * When I'm on the /projectId page:
     * I can click "Edit" to make permanent changes to project I have posted.
-    * So that I can fix any errors I make in my question.
+    * So that I can fix any errors.
 
 ## Deleting Projects
 
@@ -85,16 +85,16 @@
 
 ## Viewing a Comment
 
-* As a logged in user, I want to be able to view a selection of the most recent comments to an project.
+* As a logged in user, I want to be able to view a selection of the most recent comments to a project.
   * When I'm on the /projectId page:
     * I can see the comments associated with the project.
-    * So that I can read and comment on the comments from the community.
+    * So that I can read and respond to the comments from the community.
     * As a logged in or logged out user, I want to be able to view a specific comment.
     * I can view the content of the project, as well as the associated comments.
 
 ## Updating a Comment
 
-* As a logged in user, I want to be able to edit my comment by clicking an Edit button associated with the 
+* As a logged in user and owner of a comment, I want to be able to edit my comment by clicking an Edit button associated with the 
   comment.
   * When I'm on the /projectId page:
     * I can click "Edit" to make permanent changes to a comment I have posted.
@@ -102,7 +102,7 @@
 
 ## Deleting a Comment
 
-* As a logged in user, I want to be able to delete my comment by clicking a Delete button associated with 
+* As a logged in user and owner of a comment, I want to be able to delete my comment by clicking a Delete button associated with 
   the comment anywhere that comment appears.
   * When I'm on the /projectId pages:
     * I can click "Delete" to permanently delete a comment I have posted.
