@@ -44,6 +44,9 @@
 | updatedAt      | timestamp  | NOT NULL |
 
 Ref: Projects.userId > Users.id
+
 Ref: Instructions.projectId - Projects.id
+
 Ref: Comments.projectId > Projects.id
+
 Ref: Comments.userId > Users.id
