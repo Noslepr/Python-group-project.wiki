@@ -22,6 +22,8 @@
 | createdAt      | timestamp  | NOT NULL |
 | updatedAt      | timestamp  | NOT NULL |
 
+Ref: Projects.userId > Users.id
+
 ## Instructions
 |                |Instructions|          |
 |----------------|------------|----------|
@@ -33,6 +35,8 @@
 | createdAt      | timestamp  | NOT NULL |
 | updatedAt      | timestamp  | NOT NULL |
 
+Ref: Instructions.projectId - Projects.id
+
 ## Comments
 |                | Comments   |          |
 |----------------|------------|----------|
@@ -42,10 +46,6 @@
 | comment        | TEXT       | NOT NULL |
 | createdAt      | timestamp  | NOT NULL |
 | updatedAt      | timestamp  | NOT NULL |
-
-Ref: Projects.userId > Users.id
-
-Ref: Instructions.projectId - Projects.id
 
 Ref: Comments.projectId > Projects.id
 
