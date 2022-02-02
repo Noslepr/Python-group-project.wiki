@@ -7,3 +7,4 @@ This will be the backend api route that the front end server will use to send or
 
 
 ## /users
+The front end can use this route to verify user credentials or commit user data to the database when someone signs-up to our site.
