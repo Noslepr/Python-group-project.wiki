@@ -32,6 +32,7 @@ Ref: Projects.userId > Users.id
 | id             | INT        | PK       |
 | projectId      | INT        | NOT NULL |
 | stepOrder      | INT        | NOT NULL |
+| instructionText| TEXT       | NOT NULL |
 | photoUrl       | TEXT       |          |
 | videoUrl       | TEXT       |          |
 | createdAt      | timestamp  | NOT NULL |
