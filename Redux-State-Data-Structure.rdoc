@@ -30,9 +30,9 @@ projects = [
         overview: 'overviewString',
         createdAt: 'timestamp',
         supplies: [
-            { supply: 'supply1' },
-            { supply: 'supply2' },
-            { supply: 'supply3' }
+            { supply: 'supply1', amount: 'INT' },
+            { supply: 'supply2', amount: 'INT' },
+            { supply: 'supply3', amount: 'INT' }
         ],
         instructions: [
             { stepOrder: '1', instructionText: '...', photoUrl: '...', videoUrl: '...' },
