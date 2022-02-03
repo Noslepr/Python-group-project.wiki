@@ -18,6 +18,8 @@
 | id             | INT        | PK       |
 | userId         | INT        | NOT NULL |
 | title          | STRING(100)| NOT NULL |
+| titleImage     | text       | NOT NULL |
+| overview       | text       | NOT NULL |
 | category       | STRING(50) | NOT NULL |
 | createdAt      | timestamp  | NOT NULL |
 | updatedAt      | timestamp  | NOT NULL |
@@ -36,6 +38,17 @@ Ref: Projects.userId > Users.id
 | updatedAt      | timestamp  | NOT NULL |
 
 Ref: Instructions.projectId - Projects.id
+
+## Supplies
+|                |Supplies    |          |
+|----------------|------------|----------|
+| id             | INT        | PK       |
+| projectId      | INT        | NOT NULL |
+| supply         | STRING(150)|          |
+| createdAt      | timestamp  | NOT NULL |
+| updatedAt      | timestamp  | NOT NULL |
+
+Ref: Supplies.projectId > Project.id
 
 ## Comments
 |                | Comments   |          |
