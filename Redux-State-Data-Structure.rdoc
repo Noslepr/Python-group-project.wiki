@@ -4,7 +4,7 @@ projects = [
         title: 'projectTitle',
         owner: { username: 'user1' },
         overview: 'overviewString',
-        createdAt: 'timestep',
+        createdAt: 'timestamp',
         supplies: [
             { supply: 'supply1' },
             { supply: 'supply2' },
@@ -17,10 +17,10 @@ projects = [
             { stepOrder: '4', instructionText: '...', photoUrl: '...', videoUrl: '...' }
         ],
         comments: [
-            { user: { username: 'user1'}, comment: '...', createdAt: 'timestep' },
-            { user: { username: 'user3'}, comment: '...', createdAt: 'timestep' },
-            { user: { username: 'user2'}, comment: '...', createdAt: 'timestep' },
-            { user: { username: 'user5'}, comment: '...', createdAt: 'timestep' }
+            { user: { username: 'user1'}, comment: '...', createdAt: 'timestamp' },
+            { user: { username: 'user3'}, comment: '...', createdAt: 'timestamp' },
+            { user: { username: 'user2'}, comment: '...', createdAt: 'timestamp' },
+            { user: { username: 'user5'}, comment: '...', createdAt: 'timestamp' }
         ]
     },
     {
@@ -28,7 +28,7 @@ projects = [
         title: 'projectTitle',
         owner: { username: 'user1' },
         overview: 'overviewString',
-        createdAt: 'timestep',
+        createdAt: 'timestamp',
         supplies: [
             { supply: 'supply1' },
             { supply: 'supply2' },
@@ -41,10 +41,10 @@ projects = [
             { stepOrder: '4', instructionText: '...', photoUrl: '...', videoUrl: '...' }
         ],
         comments: [
-            { user: { username: 'user1'}, comment: '...', createdAt: 'timestep' },
-            { user: { username: 'user3'}, comment: '...', createdAt: 'timestep' },
-            { user: { username: 'user2'}, comment: '...', createdAt: 'timestep' },
-            { user: { username: 'user5'}, comment: '...', createdAt: 'timestep' }
+            { user: { username: 'user1'}, comment: '...', createdAt: 'timestamp' },
+            { user: { username: 'user3'}, comment: '...', createdAt: 'timestamp' },
+            { user: { username: 'user2'}, comment: '...', createdAt: 'timestamp' },
+            { user: { username: 'user5'}, comment: '...', createdAt: 'timestamp' }
         ]
     }
     // repeat for all projects
