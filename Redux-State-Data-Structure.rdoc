@@ -5,47 +5,47 @@ projects = [
         owner: { username: 'user1' },
         overview: 'overviewString',
         createdAt: 'timestamp',
-        supplies: [
-            { supply: 'supply1', amount: 'INT' },
-            { supply: 'supply2', amount: 'INT' },
-            { supply: 'supply3', amount: 'INT' }
-        ],
-        instructions: [
-            { stepOrder: '1', instructionText: '...', photoUrl: '...', videoUrl: '...' },
-            { stepOrder: '2', instructionText: '...', photoUrl: '...', videoUrl: '...' },
-            { stepOrder: '3', instructionText: '...', photoUrl: '...', videoUrl: '...' },
-            { stepOrder: '4', instructionText: '...', photoUrl: '...', videoUrl: '...' }
-        ],
-        comments: [
-            { user: { username: 'user1'}, comment: '...', createdAt: 'timestamp' },
-            { user: { username: 'user3'}, comment: '...', createdAt: 'timestamp' },
-            { user: { username: 'user2'}, comment: '...', createdAt: 'timestamp' },
-            { user: { username: 'user5'}, comment: '...', createdAt: 'timestamp' }
-        ]
+        supplies: {
+            id1: { supply: 'supply1', amount: 'INT' },
+            id2: { supply: 'supply2', amount: 'INT' },
+            id3: { supply: 'supply3', amount: 'INT' }
+        },
+        instructions: {
+            stepOrder1: { instructionText: '...', photoUrl: '...', videoUrl: '...' },
+            stepOrder2: { instructionText: '...', photoUrl: '...', videoUrl: '...' },
+            stepOrder3: { instructionText: '...', photoUrl: '...', videoUrl: '...' },
+            stepOrder4: { instructionText: '...', photoUrl: '...', videoUrl: '...' }
+        },
+        comments: {
+            commentId1: { user: { username: 'user1'}, comment: '...', createdAt: 'timestamp' },
+            commentId2: { user: { username: 'user3'}, comment: '...', createdAt: 'timestamp' },
+            commentId3: { user: { username: 'user2'}, comment: '...', createdAt: 'timestamp' },
+            commentId4: { user: { username: 'user5'}, comment: '...', createdAt: 'timestamp' }
+        }
     },
-    {
+     {
         id: 'projectId',
         title: 'projectTitle',
         owner: { username: 'user1' },
         overview: 'overviewString',
         createdAt: 'timestamp',
-        supplies: [
-            { supply: 'supply1', amount: 'INT' },
-            { supply: 'supply2', amount: 'INT' },
-            { supply: 'supply3', amount: 'INT' }
-        ],
-        instructions: [
-            { stepOrder: '1', instructionText: '...', photoUrl: '...', videoUrl: '...' },
-            { stepOrder: '2', instructionText: '...', photoUrl: '...', videoUrl: '...' },
-            { stepOrder: '3', instructionText: '...', photoUrl: '...', videoUrl: '...' },
-            { stepOrder: '4', instructionText: '...', photoUrl: '...', videoUrl: '...' }
-        ],
-        comments: [
-            { user: { username: 'user1'}, comment: '...', createdAt: 'timestamp' },
-            { user: { username: 'user3'}, comment: '...', createdAt: 'timestamp' },
-            { user: { username: 'user2'}, comment: '...', createdAt: 'timestamp' },
-            { user: { username: 'user5'}, comment: '...', createdAt: 'timestamp' }
-        ]
+        supplies: {
+            id1: { supply: 'supply1', amount: 'INT' },
+            id2: { supply: 'supply2', amount: 'INT' },
+            id3: { supply: 'supply3', amount: 'INT' }
+        },
+        instructions: {
+            stepOrder1: { instructionText: '...', photoUrl: '...', videoUrl: '...' },
+            stepOrder2: { instructionText: '...', photoUrl: '...', videoUrl: '...' },
+            stepOrder3: { instructionText: '...', photoUrl: '...', videoUrl: '...' },
+            stepOrder4: { instructionText: '...', photoUrl: '...', videoUrl: '...' }
+        },
+        comments: {
+            commentId1: { user: { username: 'user1'}, comment: '...', createdAt: 'timestamp' },
+            commentId2: { user: { username: 'user3'}, comment: '...', createdAt: 'timestamp' },
+            commentId3: { user: { username: 'user2'}, comment: '...', createdAt: 'timestamp' },
+            commentId4: { user: { username: 'user5'}, comment: '...', createdAt: 'timestamp' }
+        }
     }
     // repeat for all projects
 ]
