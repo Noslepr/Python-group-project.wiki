@@ -1,6 +1,5 @@
-projects = [
-    {
-        id: 'projectId',
+projects = {
+    projectId1: {
         title: 'projectTitle',
         owner: { username: 'user1' },
         overview: 'overviewString',
@@ -23,8 +22,7 @@ projects = [
             commentId4: { user: { username: 'user5'}, comment: '...', createdAt: 'timestamp' }
         }
     },
-     {
-        id: 'projectId',
+    projectId2: {
         title: 'projectTitle',
         owner: { username: 'user1' },
         overview: 'overviewString',
@@ -48,4 +46,4 @@ projects = [
         }
     }
     // repeat for all projects
-]
+}
