@@ -38,14 +38,15 @@ Ref: Projects.userId > Users.id
 | createdAt      | timestamp  | NOT NULL |
 | updatedAt      | timestamp  | NOT NULL |
 
-Ref: Instructions.projectId - Projects.id
+Ref: Instructions.projectId > Projects.id
 
 ## Supplies
 |                |Supplies    |          |
 |----------------|------------|----------|
 | id             | INT        | PK       |
 | projectId      | INT        | NOT NULL |
-| supply         | STRING(150)|          |
+| supply         | STRING(150)| NOT NULL |
+| amount         | INT        |          |
 | createdAt      | timestamp  | NOT NULL |
 | updatedAt      | timestamp  | NOT NULL |
 
